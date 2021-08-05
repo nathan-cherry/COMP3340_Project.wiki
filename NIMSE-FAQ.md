@@ -19,6 +19,8 @@ Q:How can I work at NIMSE?
 
 A: You can apply to join our team on our website at https://cherryn.myweb.cs.uwindsor.ca/COMP3340/Project/join
 
+Q: How can I know which size will fit me?
 
+A: NIMSE has a new technology that ensures any piece of clothing will fit no matter who is wearing it. We are so confident that if you are dissatisfied with your purchase you can get a full refund at any time!
 
 
