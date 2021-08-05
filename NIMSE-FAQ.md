@@ -1,0 +1,15 @@
+
+
+FAQ:
+Q:What is the purpose of your website?
+A:The answer can be found on our websites mission page at https://cherryn.myweb.cs.uwindsor.ca/COMP3340/Project/mission
+but a quick answer is that the website was designed so customers can buy the items they want while supporting a good cause.
+
+Q:When was the company created?
+A: The name NIMSE was founded in 1995 and the company began it's climb to fame then.
+
+Q:Do you ship Internationally?
+A:As of now we are a Canadian company who only ships to Canada.
+
+
+
