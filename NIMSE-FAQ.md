@@ -1,6 +1,7 @@
 
 
 FAQ:
+
 Q:What is the purpose of your website?
 A:The answer can be found on our websites mission page at https://cherryn.myweb.cs.uwindsor.ca/COMP3340/Project/mission
 but a quick answer is that the website was designed so customers can buy the items they want while supporting a good cause.
