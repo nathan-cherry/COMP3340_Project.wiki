@@ -40,7 +40,7 @@ In this section you will have access to all of the products. You can click the a
 
 You can edit any of the fields and the item will reflect the changes instantly.
 
-Lastly, we have the last part of the panel the users section.
+Lastly, we have the users section.
 
 ![](https://milovicm.myweb.cs.uwindsor.ca/imgs/14.png)
 
