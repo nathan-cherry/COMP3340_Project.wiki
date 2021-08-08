@@ -33,5 +33,5 @@ If you wish to view your cart, the dropdown menu on the top right will allow you
 
 ![](https://milovicm.myweb.cs.uwindsor.ca/imgs/7.png)
 
-Continue shopping at add as many items to your cart as you wish. As long as we have them in stock, we will be happy to sell them to you!
+Continue shopping and add as many items to your cart as you wish. As long as we have them in stock, we will be happy to sell them to you!
 Happy Shopping!
